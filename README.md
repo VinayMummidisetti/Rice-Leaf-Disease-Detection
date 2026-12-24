@@ -10,26 +10,16 @@ An end-to-end machine learning and deep learning project designed to classify ri
 
 
 
-\## Dataset
-
-
+## Dataset
 
 The dataset consists of 119 rice leaf images across three disease categories:
 
-
-
 | Disease | Images |
-
-|---|---:|
-
+| --- | ---: |
 | Bacterial Leaf Blight | 40 |
-
 | Brown Spot | 40 |
-
 | Leaf Smut | 39 |
-
-| Total | 119 |
-
+| **Total** | **119** |
 
 
 \## Project Workflow
